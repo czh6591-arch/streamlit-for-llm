@@ -1,2 +1,6 @@
 streamlit
 streamlit-extras
+openai
+anthropic
+google-generativeai
+matplotlib
