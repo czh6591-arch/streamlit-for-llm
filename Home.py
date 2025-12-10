@@ -40,3 +40,5 @@ if st.button('**Project 3** - Build a HugChat chatbot'):
     switch_page('Project_3_HugChat_chatbot')
 if st.button('**Project 4** - Build a Code Llama chatbot'):
     switch_page('Project_4_Code_Llama_chatbot')
+if st.button('**Multi-Model** - Parallel Chat with multiple AI models'):
+    switch_page('Multi_Model_Parallel_Chat')
